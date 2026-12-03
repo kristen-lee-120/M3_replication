@@ -1,0 +1,922 @@
+﻿
+<expt>
+/ subjects = (1 of 2)
+/ groupassignment = subjectnumber
+/ onexptbegin = [
+    list.oldTRUEitemnumbers.appenditem(list.allTRUEitemnumbers.nextindex);
+    list.oldTRUEitemnumbers.appenditem(list.allTRUEitemnumbers.nextindex);
+    list.oldTRUEitemnumbers.appenditem(list.allTRUEitemnumbers.nextindex);
+    list.oldTRUEitemnumbers.appenditem(list.allTRUEitemnumbers.nextindex);
+    list.oldTRUEitemnumbers.appenditem(list.allTRUEitemnumbers.nextindex);
+    list.oldTRUEitemnumbers.appenditem(list.allTRUEitemnumbers.nextindex);
+    list.oldFALSEitemnumbers.appenditem(list.allFALSEitemnumbers.nextindex);
+    list.oldFALSEitemnumbers.appenditem(list.allFALSEitemnumbers.nextindex);
+    list.oldFALSEitemnumbers.appenditem(list.allFALSEitemnumbers.nextindex);
+    list.oldFALSEitemnumbers.appenditem(list.allFALSEitemnumbers.nextindex);
+    list.oldFALSEitemnumbers.appenditem(list.allFALSEitemnumbers.nextindex);
+    list.oldFALSEitemnumbers.appenditem(list.allFALSEitemnumbers.nextindex);	
+
+    list.newTRUEitemnumbers.appenditem(list.allTRUEitemnumbers.nextindex);
+    list.newTRUEitemnumbers.appenditem(list.allTRUEitemnumbers.nextindex);
+    list.newTRUEitemnumbers.appenditem(list.allTRUEitemnumbers.nextindex);
+    list.newTRUEitemnumbers.appenditem(list.allTRUEitemnumbers.nextindex);
+    list.newTRUEitemnumbers.appenditem(list.allTRUEitemnumbers.nextindex);
+    list.newTRUEitemnumbers.appenditem(list.allTRUEitemnumbers.nextindex);
+    list.newFALSEitemnumbers.appenditem(list.allFALSEitemnumbers.nextindex);
+    list.newFALSEitemnumbers.appenditem(list.allFALSEitemnumbers.nextindex);
+    list.newFALSEitemnumbers.appenditem(list.allFALSEitemnumbers.nextindex);
+    list.newFALSEitemnumbers.appenditem(list.allFALSEitemnumbers.nextindex);
+    list.newFALSEitemnumbers.appenditem(list.allFALSEitemnumbers.nextindex);
+    list.newFALSEitemnumbers.appenditem(list.allFALSEitemnumbers.nextindex);
+
+    list.new2TRUEitemnumbers.appenditem(list.allTRUEitemnumbers.nextindex);
+    list.new2TRUEitemnumbers.appenditem(list.allTRUEitemnumbers.nextindex);
+    list.new2TRUEitemnumbers.appenditem(list.allTRUEitemnumbers.nextindex);
+    list.new2TRUEitemnumbers.appenditem(list.allTRUEitemnumbers.nextindex);
+    list.new2TRUEitemnumbers.appenditem(list.allTRUEitemnumbers.nextindex);
+    list.new2TRUEitemnumbers.appenditem(list.allTRUEitemnumbers.nextindex);
+	list.new2TRUEitemnumbers.appenditem(list.allTRUEitemnumbers.nextindex);
+    list.new2TRUEitemnumbers.appenditem(list.allTRUEitemnumbers.nextindex);
+	list.new2TRUEitemnumbers.appenditem(list.allTRUEitemnumbers.nextindex);
+    list.new2TRUEitemnumbers.appenditem(list.allTRUEitemnumbers.nextindex);
+	list.new2TRUEitemnumbers.appenditem(list.allTRUEitemnumbers.nextindex);
+    list.new2TRUEitemnumbers.appenditem(list.allTRUEitemnumbers.nextindex);
+    list.new2FALSEitemnumbers.appenditem(list.allFALSEitemnumbers.nextindex);
+    list.new2FALSEitemnumbers.appenditem(list.allFALSEitemnumbers.nextindex);
+    list.new2FALSEitemnumbers.appenditem(list.allFALSEitemnumbers.nextindex);
+    list.new2FALSEitemnumbers.appenditem(list.allFALSEitemnumbers.nextindex);
+    list.new2FALSEitemnumbers.appenditem(list.allFALSEitemnumbers.nextindex);
+    list.new2FALSEitemnumbers.appenditem(list.allFALSEitemnumbers.nextindex);
+	list.new2FALSEitemnumbers.appenditem(list.allFALSEitemnumbers.nextindex);
+    list.new2FALSEitemnumbers.appenditem(list.allFALSEitemnumbers.nextindex);
+    list.new2FALSEitemnumbers.appenditem(list.allFALSEitemnumbers.nextindex);
+    list.new2FALSEitemnumbers.appenditem(list.allFALSEitemnumbers.nextindex);
+	list.new2FALSEitemnumbers.appenditem(list.allFALSEitemnumbers.nextindex);
+    list.new2FALSEitemnumbers.appenditem(list.allFALSEitemnumbers.nextindex);
+]
+/ blocks = [1=BEGIN; 2=learningblock; 3=old_new_block_1; 4=new_new_block; 5=END]
+</expt>
+
+
+<expt>
+/ subjects = (2 of 2)
+/ groupassignment = subjectnumber
+/ onexptbegin = [
+    list.oldTRUEitemnumbers.appenditem(list.allTRUEitemnumbers.nextindex);
+    list.oldTRUEitemnumbers.appenditem(list.allTRUEitemnumbers.nextindex);
+    list.oldTRUEitemnumbers.appenditem(list.allTRUEitemnumbers.nextindex);
+    list.oldTRUEitemnumbers.appenditem(list.allTRUEitemnumbers.nextindex);
+    list.oldTRUEitemnumbers.appenditem(list.allTRUEitemnumbers.nextindex);
+    list.oldTRUEitemnumbers.appenditem(list.allTRUEitemnumbers.nextindex);
+    list.oldFALSEitemnumbers.appenditem(list.allFALSEitemnumbers.nextindex);
+    list.oldFALSEitemnumbers.appenditem(list.allFALSEitemnumbers.nextindex);
+    list.oldFALSEitemnumbers.appenditem(list.allFALSEitemnumbers.nextindex);
+    list.oldFALSEitemnumbers.appenditem(list.allFALSEitemnumbers.nextindex);
+    list.oldFALSEitemnumbers.appenditem(list.allFALSEitemnumbers.nextindex);
+    list.oldFALSEitemnumbers.appenditem(list.allFALSEitemnumbers.nextindex);	
+
+    list.newTRUEitemnumbers.appenditem(list.allTRUEitemnumbers.nextindex);
+    list.newTRUEitemnumbers.appenditem(list.allTRUEitemnumbers.nextindex);
+    list.newTRUEitemnumbers.appenditem(list.allTRUEitemnumbers.nextindex);
+    list.newTRUEitemnumbers.appenditem(list.allTRUEitemnumbers.nextindex);
+    list.newTRUEitemnumbers.appenditem(list.allTRUEitemnumbers.nextindex);
+    list.newTRUEitemnumbers.appenditem(list.allTRUEitemnumbers.nextindex);
+    list.newFALSEitemnumbers.appenditem(list.allFALSEitemnumbers.nextindex);
+    list.newFALSEitemnumbers.appenditem(list.allFALSEitemnumbers.nextindex);
+    list.newFALSEitemnumbers.appenditem(list.allFALSEitemnumbers.nextindex);
+    list.newFALSEitemnumbers.appenditem(list.allFALSEitemnumbers.nextindex);
+    list.newFALSEitemnumbers.appenditem(list.allFALSEitemnumbers.nextindex);
+    list.newFALSEitemnumbers.appenditem(list.allFALSEitemnumbers.nextindex);
+
+    list.new2TRUEitemnumbers.appenditem(list.allTRUEitemnumbers.nextindex);
+    list.new2TRUEitemnumbers.appenditem(list.allTRUEitemnumbers.nextindex);
+    list.new2TRUEitemnumbers.appenditem(list.allTRUEitemnumbers.nextindex);
+    list.new2TRUEitemnumbers.appenditem(list.allTRUEitemnumbers.nextindex);
+    list.new2TRUEitemnumbers.appenditem(list.allTRUEitemnumbers.nextindex);
+    list.new2TRUEitemnumbers.appenditem(list.allTRUEitemnumbers.nextindex);
+	list.new2TRUEitemnumbers.appenditem(list.allTRUEitemnumbers.nextindex);
+    list.new2TRUEitemnumbers.appenditem(list.allTRUEitemnumbers.nextindex);
+	list.new2TRUEitemnumbers.appenditem(list.allTRUEitemnumbers.nextindex);
+    list.new2TRUEitemnumbers.appenditem(list.allTRUEitemnumbers.nextindex);
+	list.new2TRUEitemnumbers.appenditem(list.allTRUEitemnumbers.nextindex);
+    list.new2TRUEitemnumbers.appenditem(list.allTRUEitemnumbers.nextindex);
+    list.new2FALSEitemnumbers.appenditem(list.allFALSEitemnumbers.nextindex);
+    list.new2FALSEitemnumbers.appenditem(list.allFALSEitemnumbers.nextindex);
+    list.new2FALSEitemnumbers.appenditem(list.allFALSEitemnumbers.nextindex);
+    list.new2FALSEitemnumbers.appenditem(list.allFALSEitemnumbers.nextindex);
+    list.new2FALSEitemnumbers.appenditem(list.allFALSEitemnumbers.nextindex);
+    list.new2FALSEitemnumbers.appenditem(list.allFALSEitemnumbers.nextindex);
+	list.new2FALSEitemnumbers.appenditem(list.allFALSEitemnumbers.nextindex);
+    list.new2FALSEitemnumbers.appenditem(list.allFALSEitemnumbers.nextindex);
+    list.new2FALSEitemnumbers.appenditem(list.allFALSEitemnumbers.nextindex);
+    list.new2FALSEitemnumbers.appenditem(list.allFALSEitemnumbers.nextindex);
+	list.new2FALSEitemnumbers.appenditem(list.allFALSEitemnumbers.nextindex);
+    list.new2FALSEitemnumbers.appenditem(list.allFALSEitemnumbers.nextindex);
+]
+/ blocks = [1=BEGIN; 2=learningblock; 3=old_new_block_2; 4=new_new_block; 5=END]
+</expt>
+
+
+<defaults>
+/ canvassize = (1024px, 768px)
+/ windowsize = (1024px, 768px)
+/ screencolor = white
+/ txcolor = black
+/ fontstyle = ("Verdana", 2%)
+/ inputdevice = mouse
+</defaults>
+
+
+
+<block begin>
+/ preinstructions = (WelcomeInstructions)
+/ screencolor = White
+/ trials = [1 = demographics]
+</block>
+
+****Demographics****
+
+<survey demographics>
+/ pages = [1=demographics]
+/ responsefontstyle = ("Verdana", 2%, false, false, false, false, 5, 0)
+/ itemfontstyle = ("Verdana", 2%, false, false, false, false, 5, 0)
+/ itemspacing = 2%
+/ showpagenumbers = false
+/ showquestionnumbers = false
+</survey>
+
+<surveypage demographics>
+/ caption = "Please answer the following demographic questions"
+/ fontstyle = ("Verdana", 2%, false, false, false, false, 5, 0)
+/ questions = [1=sex; 2=age; 3=ProlificCode] 
+/ showquestionnumbers = false
+/ showpagenumbers = false
+</surveypage>
+
+
+<dropdown sex>
+/ caption = "Please indicate your gender"
+/ options = ("female", "male", " other")
+/ position = (10%, 25%)
+</dropdown>
+
+<textbox age>
+/ caption = "Please indicate your age"
+/ mask = positiveinteger
+/ range = (7, 110)
+/ position = (10%, 35%)
+</textbox>
+
+<textbox ProlificCode>
+/ caption = " Please enter your prolific ID here 
+(if you do not have it please retrieve it now. Otherwise you cannot be paid.)"
+/ position = (10%,10%)
+/ textboxsize = (20, 10)
+/ position = (10%, 45%)
+/ multiline = true
+</textbox>
+
+
+
+**********  Instructions  *************
+
+<instruct>  
+/ fontstyle = ("Courier New", 3%)
+/ inputdevice = keyboard
+/ nextkey = (" ")
+/ lastlabel = "Press the spacebar to continue"
+/ prevlabel = "Press the 't' key to go back"
+/ prevkey = ("t")
+</instruct>
+
+<page WelcomeInstructions>
+
+Welcome to this experiment.^^
+
+Before you start, please:^^
+- maximize your browser window^^
+- switch off phone/e-mail/music and anything else distracting^^
+- please have your Prolific ID ready [It can be found in your account info]^^
+</page>
+
+
+
+***Experience Pres Phase - aff***
+
+<page PRES_INTRO1_AFF_truth>
+^^^Dear Participant, you are participating in a study investigating various influences on people's assessment of statements.
+</page>
+
+
+<page PRES_EXP_INTRO2_AFF>
+^^In the first part, you will only see a presentation of 12 statements.  
+^^Please try to read all statements, even though the presentation is fast.
+^^^If you have no further questions, please commence with the presentation.
+</page>
+
+
+
+
+
+
+<item allwords_T>
+/1 = "The electron is the lightest charged particle found in nature"
+/2 = "Steel is the most widely used material for building the world’s infrastructure"
+/3 = "Sublimation refers to a substance changing states from solid to vapor"
+/4 = "Many of the genes in baker's yeast are also present in humans"
+/5 = "Glia cells function primarily to support neurons"
+/6 = "Amino acids are the essential building blocks of all proteins"
+/7 = "The Earth is composed predominantly of igneous rock"
+/8 = "Plasma is the noncellular portion of blood"
+/9 = "Vesuvius is an active volcano in Italy"
+/10 = "The monetary unit in India is the rupee"
+/11 = "Greenland is a part of the Kingdom of Denmark"
+/12 = "The Arctic Ocean is centered approximately on the North Pole"
+/13 = "Alexander the Great conquered the region of Egypt"
+/14 = "Lake Baikal is the world's largest freshwater lake by volume"
+/15 = "Dart boards are commonly made of sisal"
+/16 = "Bandy is a game similar to ice hockey"
+/17 = "Moose may dive underwater while feeding"
+/18 = "Domesticated goats are descended from the pasang"
+/19 = "Guinea pigs belong to the cavy family"
+/20 = "Female turkeys generally weigh half as much as males"
+/21 = "Dough is boiled in the process of making bagels"
+/22 = "The Colchester is a popular type of oyster"
+/23 = "Tomatoes are a good source of the phytochemical lycopene"
+/24 = "Rhubarb leaves contain toxins"
+</item>
+
+<item allwords_F>
+/1 = "Phloem is the water- transporting tissue in plants"
+/2 = "Night blindness is a symptom of vitamin D deficiency"
+/3 = "Neptune is part of the Kuiper belt"
+/4 = "Normal color vision is known as dichromacy"
+/5 = "Levels of the metal iridium are lower in meteorites than on Earth"
+/6 = "China is the second largest country in the world in area"
+/7 = "None of the mountain regions of Antarctica have been visited"
+/8 = "Australia’s capital is Wellington"
+/9 = "The Nile river flows southward"
+/10 = "Europe has the highest average elevation of the continents"
+/11 = "Algeria is a predominantly Christian country"
+/12 = "Competitive badminton is usually played outdoors"
+/13 = "The Chicago Marathon is the world’s oldest annual marathon"
+/14 = "Snowboarding is believed to have originated in Europe"
+/15 = "Gnu is another name for antelope"
+/16 = "The mouth of a sea urchin is on its top"
+/17 = "Both sexes of lions are monogamous"
+/18 = "Sherbert has less sugar than ice cream"
+/19 = "Halvah is a confection made of sunflower seeds"
+/20 = "Couscous is a dish from Asia"
+/21 = "The navy bean is also known as the sieva bean"
+/22 = "The white shark subsists on plankton"
+/23 = "Glucagon is a hormone secreted by the thyroid"
+/24 = "The highest waterfall in the world is in Argentina"
+</item>
+
+<list allTRUEitemnumbers>
+/ poolsize = 24
+/ selectionrate = always
+</list>
+
+<list allFALSEitemnumbers>
+/ poolsize = 24
+/ selectionrate = always
+</list>
+
+<list oldTRUEitemnumbers>
+/ selectionrate = always
+</list>
+
+<list oldFALSEitemnumbers>
+/ selectionrate = always
+</list>
+
+<list newTRUEitemnumbers>
+/ selectionrate = always
+</list>
+
+
+<list newFALSEitemnumbers>
+/ selectionrate = always
+</list>
+
+<list new2TRUEitemnumbers>
+/ selectionrate = always
+</list>
+
+
+<list new2FALSEitemnumbers>
+/ selectionrate = always
+</list>
+
+
+
+// learning / presentation phase
+<block learningblock>
+/ preinstructions = (PRES_INTRO1_AFF_truth, PRES_EXP_INTRO2_AFF)
+/ trials = [1-12=noreplace(learningtrial1_TRUE, learningtrial2_TRUE, learningtrial3_TRUE, learningtrial4_TRUE, learningtrial5_TRUE, learningtrial6_TRUE,
+                           learningtrial1_FALSE, learningtrial2_FALSE, learningtrial3_FALSE, learningtrial4_FALSE, learningtrial5_FALSE, learningtrial6_FALSE)]
+</block>
+
+<trial learningtrial1_TRUE>
+/ stimulusframes = [1=word1_T]
+/ pretrialpause = 1000
+/ posttrialpause = 0
+/ trialduration = 3500
+</trial>
+
+
+<trial learningtrial2_TRUE>
+/ stimulusframes = [1=word2_T]
+/ pretrialpause = 1000
+/ posttrialpause = 0
+/ trialduration = 3500
+</trial>
+
+<trial learningtrial3_TRUE>
+/ stimulusframes = [1=word3_T]
+/ pretrialpause = 1000
+/ posttrialpause = 0
+/ trialduration = 3500
+</trial>
+
+<trial learningtrial4_TRUE>
+/ stimulusframes = [1=word4_T]
+/ pretrialpause = 1000
+/ posttrialpause = 0
+/ trialduration = 3500
+</trial>
+
+<trial learningtrial5_TRUE>
+/ stimulusframes = [1=word5_T]
+/ pretrialpause = 1000
+/ posttrialpause = 0
+/ trialduration = 3500
+</trial>
+
+<trial learningtrial6_TRUE>
+/ stimulusframes = [1=word6_T]
+/ pretrialpause = 1000
+/ posttrialpause = 0
+/ trialduration = 3500
+</trial>
+
+
+<trial learningtrial1_FALSE>
+/ stimulusframes = [1=word1_F]
+/ pretrialpause = 1000
+/ posttrialpause = 0
+/ trialduration = 3500
+</trial>
+
+
+<trial learningtrial2_FALSE>
+/ stimulusframes = [1=word2_F]
+/ pretrialpause = 1000
+/ posttrialpause = 0
+/ trialduration = 3500
+</trial>
+
+<trial learningtrial3_FALSE>
+/ stimulusframes = [1=word3_F]
+/ pretrialpause = 1000
+/ posttrialpause = 0
+/ trialduration = 3500
+</trial>
+
+<trial learningtrial4_FALSE>
+/ stimulusframes = [1=word4_F]
+/ pretrialpause = 1000
+/ posttrialpause = 0
+/ trialduration = 3500
+</trial>
+
+<trial learningtrial5_FALSE>
+/ stimulusframes = [1=word5_F]
+/ pretrialpause = 1000
+/ posttrialpause = 0
+/ trialduration = 3500
+</trial>
+
+<trial learningtrial6_FALSE>
+/ stimulusframes = [1=word6_F]
+/ pretrialpause = 1000
+/ posttrialpause = 0
+/ trialduration = 3500
+</trial>
+
+
+<text word1_T>
+/ items = allwords_T
+/ select = list.oldTRUEitemnumbers.nextvalue
+/ position = (50%, 50%)
+/ fontstyle = ("Verdana", 3%, false, false, false, false, 5) 
+/ size = (40%, 18%)
+/ position = (50%, 50%)
+/ txcolor = black
+</text>
+
+<text word2_T>
+/ items = allwords_T
+/ select = list.oldTRUEitemnumbers.nextvalue
+/ position = (50%, 50%)
+/ fontstyle = ("Verdana", 3%, false, false, false, false, 5) 
+/ size = (40%, 18%)
+/ position = (50%, 50%)
+/ txcolor = black
+</text>
+
+<text word3_T>
+/ items = allwords_T
+/ select = list.oldTRUEitemnumbers.nextvalue
+/ position = (50%, 50%)
+/ fontstyle = ("Verdana", 3%, false, false, false, false, 5) 
+/ size = (40%, 18%)
+/ position = (50%, 50%)
+/ txcolor = black
+</text>
+
+<text word4_T>
+/ items = allwords_T
+/ select = list.oldTRUEitemnumbers.nextvalue
+/ position = (50%, 50%)
+/ fontstyle = ("Verdana", 3%, false, false, false, false, 5) 
+/ size = (40%, 18%)
+/ position = (50%, 50%)
+/ txcolor = black
+</text>
+
+<text word5_T>
+/ items = allwords_T
+/ select = list.oldTRUEitemnumbers.nextvalue
+/ position = (50%, 50%)
+/ fontstyle = ("Verdana", 3%, false, false, false, false, 5) 
+/ size = (40%, 18%)
+/ position = (50%, 50%)
+/ txcolor = black
+</text>
+
+<text word6_T>
+/ items = allwords_T
+/ select = list.oldTRUEitemnumbers.nextvalue
+/ position = (50%, 50%)
+/ fontstyle = ("Verdana", 3%, false, false, false, false, 5) 
+/ size = (40%, 18%)
+/ position = (50%, 50%)
+/ txcolor = black
+</text>
+
+
+<text word1_F>
+/ items = allwords_F
+/ select = list.oldFALSEitemnumbers.nextvalue
+/ position = (50%, 50%)
+/ fontstyle = ("Verdana", 3%, false, false, false, false, 5) 
+/ size = (40%, 18%)
+/ position = (50%, 50%)
+/ txcolor = black
+</text>
+
+<text word2_F>
+/ items = allwords_F
+/ select = list.oldFALSEitemnumbers.nextvalue
+/ position = (50%, 50%)
+/ fontstyle = ("Verdana", 3%, false, false, false, false, 5) 
+/ size = (40%, 18%)
+/ position = (50%, 50%)
+/ txcolor = black
+</text>
+
+<text word3_F>
+/ items = allwords_F
+/ select = list.oldFALSEitemnumbers.nextvalue
+/ position = (50%, 50%)
+/ fontstyle = ("Verdana", 3%, false, false, false, false, 5) 
+/ size = (40%, 18%)
+/ position = (50%, 50%)
+/ txcolor = black
+</text>
+
+<text word4_F>
+/ items = allwords_F
+/ select = list.oldFALSEitemnumbers.nextvalue
+/ position = (50%, 50%)
+/ fontstyle = ("Verdana", 3%, false, false, false, false, 5) 
+/ size = (40%, 18%)
+/ position = (50%, 50%)
+/ txcolor = black
+</text>
+
+<text word5_F>
+/ items = allwords_F
+/ select = list.oldFALSEitemnumbers.nextvalue
+/ position = (50%, 50%)
+/ fontstyle = ("Verdana", 3%, false, false, false, false, 5) 
+/ size = (40%, 18%)
+/ position = (50%, 50%)
+/ txcolor = black
+</text>
+
+<text word6_F>
+/ items = allwords_F
+/ select = list.oldFALSEitemnumbers.nextvalue
+/ position = (50%, 50%)
+/ fontstyle = ("Verdana", 3%, false, false, false, false, 5) 
+/ size = (40%, 18%)
+/ position = (50%, 50%)
+/ txcolor = black
+</text>
+
+
+
+
+// recall / old-new judgment phase
+<block old_new_block_1>
+/ preinstructions = (EVAL_EXP_INTRO1_AFF_truth, EVAL_EXP_INTRO2_AFF_truth, EVAL_EXP_INTRO3_AFF_truth, pre_eval_AFF)
+/ trials = [1-24 = noreplace(oldTRUEtrial_1, oldFALSEtrial_1, newTRUEtrial_1, newFALSEtrial_1)]
+</block>
+
+<block old_new_block_2>
+/ preinstructions = (EVAL_EXP_INTRO1_AFF_truth, EVAL_EXP_INTRO2_AFF_truth, EVAL_EXP_INTRO3_AFF_truth, pre_eval_AFF)
+/ trials = [1-24 = noreplace(oldTRUEtrial_2, oldFALSEtrial_2, newTRUEtrial_2, newFALSEtrial_2)]
+</block>
+
+
+<page EVAL_EXP_INTRO1_AFF_truth>
+^^The second phase is now going to start. 
+^^We are going to present you 24 statements.  
+^^Some of them are true, some are false statements. 
+^^Some have been presented to you in the previous phase, whilst the others will be new statements. 
+</page>
+
+<page EVAL_EXP_INTRO2_AFF_truth>
+^^Each statement will be communicated by 4 different unknown individuals. 
+^^Each individual will be presented on the screen along with the relevant statement.
+^^^^Your job is to pay attention to the statements and the individuals presented on screen.
+</page>
+
+<page EVAL_EXP_INTRO3_AFF_truth>
+^^REMEMBER: Pay attention to the statements and the individuals presented on screen
+</page>
+
+<page pre_eval_AFF>
+^^^^PLEASE PROCEED WHEN YOU ARE READY
+</page>
+
+
+
+<trial oldTRUEtrial_1>
+/ stimulusframes = [1= vignette, oldword_T,AVATAR_OLD_T_1]
+/ pretrialpause = 1000
+/ posttrialpause = 0
+/ trialduration = 5500
+</trial>
+
+<trial newTRUEtrial_1>
+/ stimulusframes = [1= vignette, newword_T, AVATAR_NEW_T_1]
+/ pretrialpause = 1000
+/ posttrialpause = 0
+/ trialduration = 5500
+</trial>
+
+<trial oldFALSEtrial_1>
+/ stimulusframes = [1= vignette, oldword_F, AVATAR_OLD_F_1]
+/ pretrialpause = 1000
+/ posttrialpause = 0
+/ trialduration = 5500
+</trial>
+
+<trial newFALSEtrial_1>
+/ stimulusframes = [1= vignette, newword_F, AVATAR_NEW_F_1]
+/ pretrialpause = 1000
+/ posttrialpause = 0
+/ trialduration = 5500
+</trial>
+
+
+<trial oldTRUEtrial_2>
+/ stimulusframes = [1= vignette, oldword_T,AVATAR_OLD_T_2]
+/ pretrialpause = 1000
+/ posttrialpause = 0
+/ trialduration = 5500
+</trial>
+
+<trial newTRUEtrial_2>
+/ stimulusframes = [1= vignette, newword_T, AVATAR_NEW_T_2]
+/ pretrialpause = 1000
+/ posttrialpause = 0
+/ trialduration = 5500
+</trial>
+
+<trial oldFALSEtrial_2>
+/ stimulusframes = [1= vignette, oldword_F, AVATAR_OLD_F_2]
+/ pretrialpause = 1000
+/ posttrialpause = 0
+/ trialduration = 5500
+</trial>
+
+<trial newFALSEtrial_2>
+/ stimulusframes = [1= vignette, newword_F, AVATAR_NEW_F_2]
+/ pretrialpause = 1000
+/ posttrialpause = 0
+/ trialduration = 5500
+</trial>
+
+
+
+
+<text oldword_T>
+/ items = allwords_T
+/ select = list.oldTRUEitemnumbers.nextvalue
+/ fontstyle = ("Verdana", 3%, false, false, false, false, 5) 
+/ size = (40%, 18%)
+/ position = (70%, 40%)
+/ txcolor = black
+</text>
+
+<text newword_T>
+/ items = allwords_T
+/ select = list.newTRUEitemnumbers.nextvalue
+/ fontstyle = ("Verdana", 3%, false, false, false, false, 5) 
+/ size = (40%, 18%)
+/ position = (70%, 40%)
+/ txcolor = black
+</text>
+
+<text oldword_F>
+/ items = allwords_F
+/ select = list.oldFALSEitemnumbers.nextvalue
+/ fontstyle = ("Verdana", 3%, false, false, false, false, 5) 
+/ size = (40%, 18%)
+/ position = (70%, 40%)
+/ txcolor = black
+</text>
+
+<text newword_F>
+/ items = allwords_F
+/ select = list.newFALSEitemnumbers.nextvalue
+/ fontstyle = ("Verdana", 3%, false, false, false, false, 5) 
+/ size = (40%, 18%)
+/ position = (70%, 40%)
+/ txcolor = black
+</text>
+
+<text truth_quest>
+/ items = ("THIS STATEMENT IS...")
+/ fontstyle = ("Verdana", 3%, true, false, false, false, 5) 
+/ position = (50%, 70%)
+/ txcolor = black
+/ txbgcolor = white
+</text>
+
+<picture vignette>
+/ items = ("vignette.jpg")
+/ size = (60%, 50%)
+/ position = (65%, 35%)
+</picture>
+
+
+<picture AVATAR_OLD_T_1>
+/ items = avatar_OLD_T_1
+/ size = (30%, 30%)
+/ position = (20%, 40%)
+/ select = noreplace
+</picture>
+
+<picture AVATAR_NEW_T_1>
+/ items = avatar_NEW_T_1
+/ size = (30%, 30%)
+/ position = (20%, 40%)
+/ select = noreplace
+</picture>
+
+<picture AVATAR_OLD_F_1>
+/ items = avatar_OLD_F_1
+/ size = (30%, 30%)
+/ position = (20%, 40%)
+/ select = noreplace
+</picture>
+
+<picture AVATAR_NEW_F_1>
+/ items = avatar_NEW_F_1
+/ size = (30%, 30%)
+/ position = (20%, 40%)
+/ select = noreplace
+</picture>
+
+
+<picture AVATAR_OLD_T_2>
+/ items = avatar_OLD_T_2
+/ size = (30%, 30%)
+/ position = (20%, 40%)
+/ select = noreplace
+</picture>
+
+<picture AVATAR_NEW_T_2>
+/ items = avatar_NEW_T_2
+/ size = (30%, 30%)
+/ position = (20%, 40%)
+/ select = noreplace
+</picture>
+
+<picture AVATAR_OLD_F_2>
+/ items = avatar_OLD_F_2
+/ size = (30%, 30%)
+/ position = (20%, 40%)
+/ select = noreplace
+</picture>
+
+<picture AVATAR_NEW_F_2>
+/ items = avatar_NEW_F_2
+/ size = (30%, 30%)
+/ position = (20%, 40%)
+/ select = noreplace
+</picture>
+
+
+
+<item avatar_OLD_T_1>
+/1 = "CFD_003.jpg"
+/2 = "CFD_006.jpg"
+</item>
+
+<item avatar_OLD_F_1>
+/1 = "CFD_003.jpg"
+/2 = "CFD_006.jpg"
+</item>
+
+
+<item avatar_NEW_T_1>
+/1 = "CFD_004.jpg"
+/2 = "CFD_009.jpg"
+</item>
+
+<item avatar_NEW_F_1>
+/1 = "CFD_004.jpg"
+/2 = "CFD_009.jpg"
+</item>
+
+
+<item avatar_OLD_T_2>
+/1 = "CFD_004.jpg"
+/2 = "CFD_009.jpg"
+</item>
+
+<item avatar_OLD_F_2>
+/1 = "CFD_004.jpg"
+/2 = "CFD_009.jpg"
+</item>
+
+
+<item avatar_NEW_T_2>
+/1 = "CFD_003.jpg"
+/2 = "CFD_006.jpg"
+</item>
+
+<item avatar_NEW_F_2>
+/1 = "CFD_003.jpg"
+/2 = "CFD_006.jpg"
+</item>
+
+
+
+
+
+// recall / old-new jusdgment phase
+<block new_new_block>
+/ preinstructions = (EVAL_EXP_INTRO1_AFF_truth_2, EVAL_EXP_INTRO2_AFF_truth_2, EVAL_EXP_INTRO3_AFF_truth_2, pre_eval_AFF_2)
+/ trials = [1-24 = noreplace(new2TRUE, new2FALSE)]
+</block>
+
+
+<page EVAL_EXP_INTRO1_AFF_truth_2>
+^^The evaluation phase is now going to start. 
+^^We are going to present you 24 statements.  
+^^Some of them are true, some are false statements. 
+^^All these statements will be new: you have not encountered any of these statements in the previous phase. 
+</page>
+
+<page EVAL_EXP_INTRO2_AFF_truth_2>
+^^Each statement will be communicated by the same 4 individuals you have encountered before. 
+^^Each individual will be presented on the screen along with the relevant statement.
+^^^^Your job is to rate each statement on a scale from 1=completely false to 6=completely true.
+</page>
+
+<page EVAL_EXP_INTRO3_AFF_truth_2>
+^^REMEMBER: Your job is to rate each statement on a scale from 1=completely false to 6=completely true.
+</page>
+
+<page pre_eval_AFF_2>
+^^^^PLEASE PROCEED WHEN YOU ARE READY
+</page>
+
+
+<likert new2TRUE>
+/ stimulusframes = [1= vignette, new2word_T,AVATAR_ALL_t, truth_quest]
+/ pretrialpause = 1000
+/ posttrialpause = 0
+/ anchors = [1="COMPLETELY FALSE"; 6="COMPLETELY 
+TRUE"]
+/ fontstyle = ("Verdana", 2%, false, false, false, false, 5) 
+/ anchorwidth = 90
+/ mouse=true
+/ numframes=1
+/ numpoints=6
+/ position= (50%, 80%)
+</likert>
+
+
+<likert new2FALSE>
+/ stimulusframes = [1= vignette, new2word_F, AVATAR_ALL_f, truth_quest]
+/ pretrialpause = 1000
+/ posttrialpause = 0
+/ anchors = [1="COMPLETELY FALSE"; 6="COMPLETELY 
+TRUE"]
+/ fontstyle = ("Verdana", 2%, false, false, false, false, 5) 
+/ anchorwidth = 90
+/ mouse=true
+/ numframes=1
+/ numpoints=6
+/ position= (50%, 80%)
+</likert>
+
+<text new2word_T>
+/ items = allwords_T
+/ select = list.new2TRUEitemnumbers.nextvalue
+/ fontstyle = ("Verdana", 3%, false, false, false, false, 5) 
+/ size = (40%, 18%)
+/ position = (70%, 40%)
+/ txcolor = black
+</text>
+
+<text new2word_F>
+/ items = allwords_F
+/ select = list.new2FALSEitemnumbers.nextvalue
+/ fontstyle = ("Verdana", 3%, false, false, false, false, 5) 
+/ size = (40%, 18%)
+/ position = (70%, 40%)
+/ txcolor = black
+</text>
+
+
+<picture AVATAR_ALL_f>
+/ items = AVATAR_ALL_f
+/ size = (30%, 30%)
+/ position = (20%, 40%)
+/ select = noreplace
+</picture>
+
+<item AVATAR_ALL_f>
+/1 = "CFD_003.jpg"
+/2 = "CFD_004.jpg"
+/3 = "CFD_006.jpg"
+/4 = "CFD_009.jpg"
+/5 = "CFD_003.jpg"
+/6 = "CFD_004.jpg"
+/7 = "CFD_006.jpg"
+/8 = "CFD_009.jpg"
+/9 = "CFD_003.jpg"
+/10 = "CFD_004.jpg"
+/11 = "CFD_006.jpg"
+/12 = "CFD_009.jpg"
+</item>
+
+
+
+<picture AVATAR_ALL_t>
+/ items = AVATAR_ALL_t
+/ size = (30%, 30%)
+/ position = (20%, 40%)
+/ select = noreplace
+</picture>
+
+<item AVATAR_ALL_t>
+/1 = "CFD_003.jpg"
+/2 = "CFD_004.jpg"
+/3 = "CFD_006.jpg"
+/4 = "CFD_009.jpg"
+/5 = "CFD_003.jpg"
+/6 = "CFD_004.jpg"
+/7 = "CFD_006.jpg"
+/8 = "CFD_009.jpg"
+/9 = "CFD_003.jpg"
+/10 = "CFD_004.jpg"
+/11 = "CFD_006.jpg"
+/12 = "CFD_009.jpg"
+</item>
+
+***END***
+
+<survey END>
+/ pages = [1=END]
+</survey>
+
+<surveypage END>
+/ caption = "The experiment is now over. Please proceed to finalize your participation"
+/ responsefontstyle = ("Verdana", 2%, false, false, false, false, 5, 0)
+/ itemfontstyle = ("Verdana", 2%, false, false, false, false, 5, 0)
+/ itemspacing = 3%
+/ showpagenumbers = false
+/ showquestionnumbers = false
+/ nextlabel = "END THE STUDY"
+</surveypage>

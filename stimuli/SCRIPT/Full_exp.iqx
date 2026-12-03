@@ -1,0 +1,17 @@
+﻿<batch>
+/ groups = (1 of 3)
+/ groupassignment = groupnumber
+/ file="tbr_Cred_PAIR_TRUTH_2.iqx"
+</batch>
+
+<batch>
+/ groups = (2 of 3)
+/ groupassignment = groupnumber
+/ file="tbr_Cred_PAIR_ONLY_2.iqx"
+</batch>
+
+<batch>
+/ groups = (3 of 3)
+/ groupassignment = groupnumber
+/ file="tbr_Cred_PAIR_RECOG_2.iqx"
+</batch>
